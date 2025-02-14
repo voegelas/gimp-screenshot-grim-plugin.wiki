@@ -1,5 +1,7 @@
 # gimp-screenshot-grim-plugin
 
+[![build result](https://build.opensuse.org/projects/home:voegelas/packages/gimp-screenshot-grim-plugin/badge.svg?type=default)](https://build.opensuse.org/package/show/home:voegelas/gimp-screenshot-grim-plugin)
+
 This [GIMP](https://www.gimp.org/) plug-in lets the user select a region of a Wayland desktop and then creates an image from the selected region. The plug-in adds the menu item "Screenshot with grim..." to the File > Create menu.
 
 The plug-in requires the command-line utilities [grim](https://gitlab.freedesktop.org/emersion/grim) and [slurp](https://github.com/emersion/slurp) and can be used with Wayland compositors such as [Sway](https://swaywm.org/) and [River](https://isaacfreund.com/software/river/).
