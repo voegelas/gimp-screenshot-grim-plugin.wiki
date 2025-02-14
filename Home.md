@@ -6,6 +6,8 @@ This [GIMP](https://www.gimp.org/) plug-in lets the user select a region of a Wa
 
 ![grafik](https://github.com/user-attachments/assets/56a9514d-f8b1-4107-87e3-46eb78255f4c)
 
-The plug-in requires the command-line utilities [grim](https://gitlab.freedesktop.org/emersion/grim) and [slurp](https://github.com/emersion/slurp) and can be used with Wayland compositors such as [Sway](https://swaywm.org/) and [River](https://isaacfreund.com/software/river/).
+The plug-in can be used with wlroots-based Wayland compositors such as [Sway](https://swaywm.org/) and [River](https://isaacfreund.com/software/river/).
+
+The plug-in requires the command-line utilities [grim](https://gitlab.freedesktop.org/emersion/grim) and [slurp](https://github.com/emersion/slurp).
 
 * [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/gimp-screenshot-grim-plugin)
