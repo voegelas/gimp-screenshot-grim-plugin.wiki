@@ -10,4 +10,4 @@ The plug-in can be used with Wayland compositors such as [Sway](https://swaywm.o
 
 The plug-in requires [grim](https://gitlab.freedesktop.org/emersion/grim) and [slurp](https://github.com/emersion/slurp).
 
-* [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/gimp-screenshot-grim-plugin)
+[Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/gimp-screenshot-grim-plugin) are available.
