@@ -8,6 +8,6 @@ This [GIMP](https://www.gimp.org/) plug-in lets the user select a region of a Wa
 
 The plug-in can be used with wlroots-based Wayland compositors such as [Sway](https://swaywm.org/) and [River](https://isaacfreund.com/software/river/).
 
-The plug-in requires [grim](https://gitlab.freedesktop.org/emersion/grim) and [slurp](https://github.com/emersion/slurp).
+The plug-in requires [Simon Ser's Wayland tools](https://wayland.emersion.fr/) grim and slurp.
 
 [Debian and RPM packages](https://build.opensuse.org/package/show/home:voegelas/gimp-screenshot-grim-plugin) are available.
